@@ -46,7 +46,7 @@ The repository is organized into two main project folders.
 ├── DevSecOps/
 │   ├── Jenkins/
 │   │   ├── SecurityScanCE.groovy
-│   │   └── SecurityScan-AQA.groovy
+│   │   
 │   └── Config/
 │       └── organizationsCE.json
 │
