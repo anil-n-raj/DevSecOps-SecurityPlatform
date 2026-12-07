@@ -104,7 +104,7 @@ This folder contains the Jenkins pipeline definitions and scan configuration use
 
 **Jenkins/**
 - `SecurityScanCE.groovy` — pipeline for the configured repository security scan workflow.
-- `SecurityScan-AQA.groovy` — pipeline definition for the configured AQA scan workflow.
+
 
 **Config/**
 - `organizationsCE.json` — sample organization/repository scan configuration, including enabled state, notification recipients, exclusions, branches, and scan strategies.
