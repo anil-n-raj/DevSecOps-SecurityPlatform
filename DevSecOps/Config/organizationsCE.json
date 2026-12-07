@@ -1,0 +1,27 @@
+{
+  "organizations": [
+    {
+      "name": "ExampleOrganization",
+      "enabled": true,
+      "mailRecipients": {
+        "to": [],
+        "cc": []
+      },
+      "exclude_repositories": [],
+      "exclude_patterns": [
+        ".*-archive",
+        ".*-sandbox"
+      ],
+      "branches": [
+        {
+          "name": "main",
+          "scan_strategy": {
+            "daily": "differential",
+            "weekly": "full",
+            "monthly": "full"
+          }
+        }
+      ]
+    }
+  ]
+}

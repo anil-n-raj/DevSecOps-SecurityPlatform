@@ -1,0 +1,56 @@
+{
+  "package_prefixes": [
+    "Saras.",
+    "SarasGo.",
+    "Excel.",
+    "ExcelAssess.",
+    "EnhanzED.",
+    "Enabled.",
+    "HDC.",
+    "VTCT.",
+    "MOE.",
+    "Course",
+    "Item",
+    "TestPlayer"
+  ],
+
+  "packages": [
+    "ItemResponseProcessing",
+    "ItemRequestProcessing",
+    "Saras.AI.ImageProcessing",
+    "Saras.TA.AuthenticatorAuthorizor",
+    "Saras.TestDelivery.ResponseProcessing",
+    "ExcelAssess.Aws.S3Storage",
+	"SARAS_eLAF.ResponseProcessing.BusinessLogic",
+	"StackExchange.Redis",
+	"wkhtmltopdf.exe",
+	"Wkhtmltopdf.NetCore",
+	"Testcontainers.Redis",
+	"QuesMatrix.Redis",
+	"QuesMatrix.RedisStream",
+	"QuesMatrix.ResourceFile",
+	"CronExpressionDescriptor"
+  ],
+
+  "repository_keywords": [
+    "\\dependencies\\saras",
+    "\\dependencies\\excelassess",
+    "\\dependencies\\enabled",
+    "\\dependencies\\enhanzed",
+    "\\dependencies\\hdc",
+    "\\dependencies\\vtct",
+    "\\dependencies\\moe"
+  ],
+
+  "internal_vendors": [
+    "saras",
+    "sarasgo",
+    "excelsoft",
+    "excelassess",
+    "hdc",
+    "vtct",
+    "moe",
+    "enhanzed",
+    "enabled"
+  ]
+}
